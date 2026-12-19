@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: Παρακαλώ αναφέρετε την ελληνική έκδοση των σημειώσεων.
+authors:
+- family-names: Korakakis
+  given-names: Georgios
+  orcid: https://orcid.org/0009-0005-0042-6348
+  affiliation: University of West Attica
+title: 'Εκδοτικά Συστήματα και Εφαρμογές Ηλεκτρονικών Εκδόσεων: Σημειώσεις και παρουσιάσεις
+  του μαθήματος'
+version: '1.1'
+license: CC-BY-NC-ND-4.0
+doi: 10.5281/zenodo.25373761
+url: https://doi.org/10.5281/zenodo.25373761
+preferred-citation:
+  authors:
+  - family-names: Korakakis
+    given-names: Georgios
+    orcid: https://orcid.org/0009-0005-0042-6348
+    affiliation: University of West Attica
+  type: manual
+  title: 'Εκδοτικά Συστήματα και Εφαρμογές Ηλεκτρονικών Εκδόσεων: Σημειώσεις και παρουσιάσεις
+    του μαθήματος'
+  year: 2026
+  version: '1.1'
+  doi: 10.5281/zenodo.25373761
+  url: https://doi.org/10.5281/zenodo.25373761
+  publisher:
+    name: Zenodo
